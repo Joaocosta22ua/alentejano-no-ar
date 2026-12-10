@@ -1,0 +1,13 @@
+node_modules/
+.expo/
+dist/
+*.log
+ios/
+
+# Projeto Android: entra no repositório, menos o que o Gradle gera
+android/.gradle/
+android/build/
+android/app/build/
+android/app/.cxx/
+android/.kotlin/
+android/local.properties

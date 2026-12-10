@@ -1,0 +1,15 @@
+# Configurações com passwords (nunca no repositório)
+web/config/config.local.php
+deploy/config.producao.php
+
+# Instruções do assistente de programação (têm dados do servidor da escola)
+CLAUDE.md
+
+# Sistema e editores
+.DS_Store
+.vscode/
+*.code-workspace
+
+# Dependências e builds
+node_modules/
+*.apk
